@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM</title>
+</head>
+<body>
+    <script>
+
+        let bakiye = 5000; 
+
+        let islem = prompt("Lütfen bir işlem seçiniz:\n1- Bakiye Görüntüleme\n2- Para Çekme\n3- Para Yatırma");
+
+        switch(islem) {
+
+            case "1":
+                alert("Mevcut bakiyeniz: " + bakiye + " TL");
+                break;
+            case "2":
+                let cekilecekTutar = Number(prompt("Çekmek istediğiniz tutarı giriniz:"));
+                
+                if (cekilecekTutar > bakiye) {
+                    alert("Yetersiz Bakiye!!!");
+                } else {
+                    bakiye = bakiye - cekilecekTutar; 
+                    alert("İşlem Başarılı. Kalan Bakiyeniz: " + bakiye + " TL");
+                }
+
+                break;
+            case "3":
+                let yatirilacakTutar = Number(prompt("Yatırmak istediğiniz tutarı giriniz:"));
+
+                bakiye = bakiye + yatirilacakTutar;
+                alert("İşlem Başarılı. Bakiyeniz: " + bakiye + " TL");
+                
+                break;
+            default:
+                alert("Geçersiz işlem kodu seçtiniz!");
+                break;
+        }
+
+    </script>
+</body>
+</html>

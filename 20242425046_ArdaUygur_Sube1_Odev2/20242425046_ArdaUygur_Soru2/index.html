@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YAS</title>
+</head>
+<body>
+    <script>
+        
+        let yas = Number(prompt("Lütfen yaşınızı giriniz:"));
+
+        if (isNaN(yas)) {
+            alert("Geçerli bir yaş giriniz!");
+        }
+        else if (yas < 18) {
+            alert("Reşit değilsiniz.");
+        } 
+        else if (yas >= 18) {
+            
+            let ogrenciMi = confirm("Öğrenci misiniz? (Evet için Tamam, Hayır için İptal'e basınız)");
+
+            if (ogrenciMi === true) {
+                alert("Hoşgeldiniz öğrenci!");
+            } else {
+                alert("Hoşgeldiniz!");
+            }
+        }
+
+    </script>
+</body>
+</html>
