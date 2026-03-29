@@ -3,13 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ATM</title>
+    <title>ODEV_3/SORU_2</title>
+    <style>
+        body {
+            background-color: #141414;
+            color: white;
+        }
+        .card {
+            width: 250px; 
+            margin: 3px;
+            display: inline-block;
+        }
+        .card img {
+            width: 100%;
+            border-radius: 4px;
+        }
+    </style>
 </head>
 <body>
     <script>
+        for (let i = 1; i <= 5; i++) {
 
+            let h2 = document.createElement("h2");
+            h2.innerHTML = "Kategori " + i; 
+            document.body.appendChild(h2);
 
+            for (let j = 1; j <= 3; j++) {
 
+                let card = document.createElement("div");
+                card.className = "card";
+
+                let img = document.createElement("img");
+                img.src = "https://picsum.photos/250/140?random=" + i + j;
+
+                card.appendChild(img);
+                document.body.appendChild(card);
+            }
+        }
     </script>
 </body>
 </html>

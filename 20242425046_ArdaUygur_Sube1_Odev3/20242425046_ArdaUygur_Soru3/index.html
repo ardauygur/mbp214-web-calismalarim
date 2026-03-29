@@ -3,13 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ATM</title>
+    <title>ODEV_3/SORU_3</title>
 </head>
 <body>
     <script>
+        let sayi1 = 0;
+        let sayi2 = 1;
 
+        let sayac = 1;
 
+        while (sayac <= 20) {
+            
+            document.write(sayi1 + "<br>");
 
+            let yeniSayi = sayi1 + sayi2;
+            
+            sayi1 = sayi2;
+            sayi2 = yeniSayi;
+            
+            sayac++;
+        }
     </script>
 </body>
 </html>

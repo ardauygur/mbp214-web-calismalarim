@@ -3,13 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ATM</title>
+    <title>ODEV_3/SORU_1</title>
 </head>
 <body>
     <script>
+        let urunSayisi = Number(prompt("Kaç farklı ürün gireceksiniz?"));
+        let sepetToplami = 0;
 
 
+        for (let i = 1; i <= urunSayisi; i++) {
 
+            let urunAd = prompt(i + ". Ürünün adını giriniz:");
+            
+            let urunFiyat = Number(prompt(urunAd + " ürününün fiyatını giriniz:"));
+
+            while (urunFiyat < 0) {
+                urunFiyat = Number(prompt("Hata! Fiyat 0'dan küçük olamaz. Lütfen tekrar giriniz:"));
+            }
+
+            let urunAdet = Number(prompt(urunAd + " ürününden kaç adet alınacak?"));
+
+            while (urunAdet < 1) {
+                urunAdet = Number(prompt("Hata! Adet 1'den küçük olamaz. Lütfen tekrar giriniz:"));
+            }
+
+            let urunToplam = urunFiyat * urunAdet;
+            sepetToplami += urunToplam;
+
+            document.write("Fiyatı " + urunFiyat + " TL olan " + urunAd + "'den " + urunAdet + " adet alındı.<br>");
+            document.write("Toplam Fiyat: " + urunToplam + " TL<br><br>");
+        }
+
+        document.write("İndirimsiz Sepet Toplamı: " + sepetToplami + " TL<br>");
+
+        if (sepetToplami >= 1000) {
+            sepetToplami = sepetToplami - (sepetToplami * 0.10);
+            document.write("Uygulanan İndirim: %10<br>");
+        } else if (sepetToplami >= 500 && sepetToplami < 1000) {
+            sepetToplami = sepetToplami - (sepetToplami * 0.05);
+            document.write("Uygulanan İndirim: %5<br>");
+        } else {
+            document.write("İndirim Yok<br>");
+        }
+
+        document.write("İndirimli Sepet Toplamı: " + sepetToplami + " TL<br>");
     </script>
 </body>
 </html>
