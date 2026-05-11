@@ -1,0 +1,25 @@
+body {
+    background-color: #dadada;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+button {
+    background-color: #00f7ff;
+    padding: 10px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    margin: 5px;
+}
+ul {
+    text-align: left;
+    max-width: 500px;
+    margin: 20px auto;
+}
+.kart {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+}
